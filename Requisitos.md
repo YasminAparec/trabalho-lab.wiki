@@ -20,3 +20,8 @@ Política de Senhas: Implementar requisitos de senha fortes (comprimento mínimo
 Formulário de Login: Permitir que usuários registrados entrem na sua conta usando um nome de usuário (ou e-mail) e senha.
 
 Recuperação de Senha: Oferecer uma opção de recuperação de senha para usuários que esquecem suas credenciais, geralmente através de um link de redefinição enviado por e-mail.
+
+| ID | Descrição            | Entrada  | Saida |
+| ------------- | -------------        | ------------- | ------------- |
+| FR- 01  | Cadastro de Usuário  | Formulário de registro, verificação de E-mail, política de senhas  | Cadastro de usuario criada  |
+| FR- 02 | Login de Usuário         | Formulário de login, recuperação de senha  |Login feito  |
