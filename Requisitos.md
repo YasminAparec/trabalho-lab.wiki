@@ -23,5 +23,9 @@ Recuperação de Senha: Oferecer uma opção de recuperação de senha para usu�
 
 | ID | Descrição            | Entrada  | Saida |
 | ------------- | -------------        | ------------- | ------------- |
-| FR- 01  | Cadastro de Usuário  | Formulário de registro, verificação de E-mail, política de senhas  | Cadastro de usuario criada  |
+| FR- 01  | Cadastro de Usuário  | Formulário de registro, verificação de E-mail, política de senhas  | Cadastro de usuário criada  |
 | FR- 02 | Login de Usuário         | Formulário de login, recuperação de senha  |Login feito  |
+| FR- 02 | Propostas e sugestões         | na pagina principal o usuário poderá deixar sua proposta  |proposta enviada |
+| FR- 02 | Votação e prioridade        | enquete para que o usuário possa votar na proposta que desejar   |enquete respondida |
+| FR- 02 | Comentário e discussões        | item onde o usuário pode deixar sua opinião  |comentário registrado  |
+| FR- 02 | Transparência e acompanhamento         | item onde os usuários podem acompanhar os projetos da cidade  |acompanhamento feito  |
