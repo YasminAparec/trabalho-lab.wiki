@@ -38,6 +38,6 @@ Recuperação de Senha: Oferecer uma opção de recuperação de senha para usu�
 
 
 | Tipo          | Descrição  |
-| ------------- | ------------- | ------------- | ------------- |
-| Formulário de registro, verificação de E-mail, política de senhas  | Cadastro de usuário criada  |
-| Formulário de registro, verificação de E-mail, política de senhas  | Cadastro de usuário criada  |
+| ------------- | ------------- | 
+|Segurança  | Politicas de senhas, verificação de senhas  |
+|Desempenho  | o site só vai suportar 10 usuários ao mesmo tempo  |
