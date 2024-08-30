@@ -31,6 +31,6 @@ Recuperação de Senha: Oferecer uma opção de recuperação de senha para usu�
 | FR- 06 | Transparência e acompanhamento         | item onde os usuários podem acompanhar os projetos da cidade  |acompanhamento feito  |
 
 
-| Tipo            | Descrição  |
-| ------------- | -------------        | ------------- | ------------- |
+| Tipo          | Descrição  |
+| ------------- | ------------- | ------------- | ------------- |
 | Formulário de registro, verificação de E-mail, política de senhas  | Cadastro de usuário criada  |
