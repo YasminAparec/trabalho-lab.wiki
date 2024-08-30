@@ -29,3 +29,8 @@ Recuperação de Senha: Oferecer uma opção de recuperação de senha para usu�
 | FR- 04 | Votação e prioridade        | enquete para que o usuário possa votar na proposta que desejar   |enquete respondida |
 | FR- 05 | Comentário e discussões        | item onde o usuário pode deixar sua opinião  |comentário registrado  |
 | FR- 06 | Transparência e acompanhamento         | item onde os usuários podem acompanhar os projetos da cidade  |acompanhamento feito  |
+
+
+| Tipo            | Descrição  |
+| ------------- | -------------        | ------------- | ------------- |
+| Formulário de registro, verificação de E-mail, política de senhas  | Cadastro de usuário criada  |
