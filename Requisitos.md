@@ -40,3 +40,4 @@ Recuperação de Senha: Oferecer uma opção de recuperação de senha para usu�
 | Tipo          | Descrição  |
 | ------------- | ------------- | ------------- | ------------- |
 | Formulário de registro, verificação de E-mail, política de senhas  | Cadastro de usuário criada  |
+| Formulário de registro, verificação de E-mail, política de senhas  | Cadastro de usuário criada  |
