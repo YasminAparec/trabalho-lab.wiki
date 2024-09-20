@@ -1,6 +1,6 @@
-# Briefing
 
-Perguntas:
+
+# Perguntas:
 
 1- Qual o nome da empresa?
 2- Qual o segmento da empresa?
