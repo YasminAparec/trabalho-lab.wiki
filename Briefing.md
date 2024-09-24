@@ -4,11 +4,18 @@
 
 1- Qual o nome da empresa?
 
+Participação Cidadã.
+
 2- Qual o segmento da empresa?
+
+
 
 3- Qual o público-alvo?
 
+Toda a população cabo-verdense.
+
 4- O projeto se refere a (1)site, (2)sistema ou (3)aplicativo? Ou todos?
+
 
 5- A empresa possui Marca ou Manual de Identidade Visual?
 
