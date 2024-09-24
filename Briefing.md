@@ -34,7 +34,8 @@
 
 8- Quais são as 3 referências de sites modelo?
 
-Better Reykjavik;
+* Better Reykjavik;
+* Decidim Barcelona;
 
 
 9- Qual o prazo de lançamento do produto?
