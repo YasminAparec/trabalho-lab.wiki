@@ -20,13 +20,18 @@ Refere-se a um site.
 
 5- A empresa possui Marca ou Manual de Identidade Visual?
 
+
+
 6- Qual o objetivo do projeto?
 
-Oferecer um site eficiente e dinâmico onde a população de Cabo Verde vai deixar suas propostas para a melhoria da cidade, 
+Oferecer um site eficiente e dinâmico onde a população de Cabo Verde vai deixar suas opiniões para a melhoria da cidade, votar em propostas desenvolvidas pela prefeitura e realizar o acompanhamento da implementação dos projetos.
 
 7- Quais são os 3 principais concorrentes da empresa?
 
+
+
 8- Quais são as 3 referências de sites modelo?
+
 
 9- Qual o prazo de lançamento do produto?
 
