@@ -22,7 +22,7 @@ Refere-se a um site.
 
 6- Qual o objetivo do projeto?
 
-Oferecer um site eficiente e dinâmico onde a população de Cabo Verde vai deixar suas propostas para a cidade
+Oferecer um site eficiente e dinâmico onde a população de Cabo Verde vai deixar suas propostas para a melhoria da cidade, 
 
 7- Quais são os 3 principais concorrentes da empresa?
 
